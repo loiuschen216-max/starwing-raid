@@ -6,10 +6,6 @@
 
 ![STARWING RAID 封面](screenshots/cover.png)
 
-|  |  |
-|--|--|
-| ![游戏截图 1](screenshots/screenshot_1.png) |
-
 ## 技术栈
 
 - 原生 HTML5 + Canvas + JavaScript
