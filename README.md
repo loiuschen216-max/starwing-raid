@@ -2,6 +2,15 @@
 
 一款太空主题的街机射击 H5 小游戏。玩家操控战机在星空中穿梭，击败敌机与 Boss，收集道具升级成长。
 
+## 游戏预览
+
+![STARWING RAID 封面](screenshots/cover.png)
+
+|  |  |
+|--|--|
+| ![游戏截图 1](screenshots/screenshot_1.png) | ![游戏截图 2](screenshots/screenshot_2.png) |
+| ![游戏截图 3](screenshots/screenshot_3.png) | ![游戏截图 4](screenshots/screenshot_4.png) |
+
 ## 技术栈
 
 - 原生 HTML5 + Canvas + JavaScript
